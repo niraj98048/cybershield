@@ -1,0 +1,988 @@
+/* =========================================
+   GOOGLE FONT
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/* =========================================
+   GENERAL STYLING
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080D1A;
+    color: #FFFFFF;
+    overflow-x: hidden;
+}
+
+:root {
+    --bg-color: #080D1A;
+    --secondary-bg: #101A2D;
+    --primary-color: #00D4FF;
+    --secondary-color: #00E5A0;
+    --text-color: #FFFFFF;
+    --text-secondary: #A0AEC0;
+}
+
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.header {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8, 13, 26, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(15px);
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text-color);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+
+/* Navigation Links */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    left: 0;
+    bottom: -7px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover::after,
+.navbar a.active::after {
+    width: 100%;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--primary-color);
+}
+
+
+/* Dashboard Button */
+
+.dashboard-btn {
+    background: var(--primary-color);
+    color: var(--bg-color);
+    padding: 11px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.15);
+}
+
+.dashboard-btn:hover {
+    background: var(--secondary-color);
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(0, 229, 160, 0.3);
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 85vh;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Background Glow */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: var(--primary-color);
+    filter: blur(180px);
+    opacity: 0.12;
+    top: 15%;
+    right: 10%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.hero-content,
+.hero-image {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.hero-content {
+    max-width: 600px;
+}
+
+
+/* Hero Badge */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 18px;
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    border-radius: 30px;
+    color: var(--primary-color);
+    font-size: 13px;
+    margin-bottom: 25px;
+    background: rgba(0, 212, 255, 0.05);
+}
+
+.hero-badge span {
+    width: 8px;
+    height: 8px;
+    background: var(--secondary-color);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--secondary-color);
+}
+
+
+/* Main Heading */
+
+.hero-content h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+.hero-content h1 span {
+    color: var(--primary-color);
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+}
+
+
+/* Description */
+
+.hero-content > p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+    max-width: 550px;
+}
+
+
+/* =========================================
+   HERO BUTTONS
+========================================= */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 45px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+
+/* Primary Button */
+
+.primary-btn {
+    background: var(--primary-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.15);
+}
+
+.primary-btn:hover {
+    background: var(--secondary-color);
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(0, 229, 160, 0.25);
+}
+
+
+/* Secondary Button */
+
+.secondary-btn {
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.secondary-btn:hover {
+    background: var(--primary-color);
+    color: var(--bg-color);
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   HERO STATISTICS
+========================================= */
+
+.hero-stats {
+    display: flex;
+    gap: 45px;
+    flex-wrap: wrap;
+}
+
+.hero-stats div {
+    border-left: 2px solid var(--primary-color);
+    padding-left: 12px;
+}
+
+.hero-stats h3 {
+    color: var(--primary-color);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.hero-stats p {
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   HERO IMAGE
+========================================= */
+
+.hero-image {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 480px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 30px rgba(0, 212, 255, 0.2));
+    animation: float 4s ease-in-out infinite;
+}
+
+
+/* Floating Animation */
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+
+    .header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 70px 5%;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-image {
+        width: 42%;
+    }
+
+}
+
+
+/* Mobile Devices */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .dashboard-btn {
+        display: inline-block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 6%;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-content > p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        max-width: 380px;
+    }
+
+}
+
+
+/* Small Mobile Devices */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-badge {
+        font-size: 11px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-stats h3 {
+        font-size: 21px;
+    }
+
+}
+/* Footer */
+
+.footer {
+    padding: 25px 8%;
+    background: #101A2D;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer p {
+    color: #A0AEC0;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+/* =========================================
+   FEATURES SECTION
+========================================= */
+
+.features {
+    padding: 100px 8%;
+    background: #101A2D;
+}
+
+
+/* Section Heading */
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.section-tag {
+    color: #00D4FF;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.section-heading h2 span {
+    color: #00D4FF;
+}
+
+.section-heading p {
+    color: #A0AEC0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Features Container */
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* Feature Card */
+
+.feature-card {
+    background: #080D1A;
+    padding: 35px 25px;
+    border: 1px solid rgba(0, 212, 255, 0.12);
+    border-radius: 12px;
+    transition: 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Card Hover Effect */
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border-color: #00D4FF;
+    box-shadow: 0 10px 35px rgba(0, 212, 255, 0.12);
+}
+
+
+/* Feature Icon */
+
+.feature-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 212, 255, 0.1);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 12px;
+    font-size: 30px;
+    margin-bottom: 25px;
+    transition: 0.3s ease;
+}
+
+
+/* Icon Hover */
+
+.feature-card:hover .feature-icon {
+    background: rgba(0, 212, 255, 0.2);
+    transform: scale(1.1);
+}
+
+
+/* Card Heading */
+
+.feature-card h3 {
+    color: #FFFFFF;
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+
+/* Card Description */
+
+.feature-card p {
+    color: #A0AEC0;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* Feature Link */
+
+.feature-link {
+    color: #00D4FF;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.feature-link:hover {
+    color: #00E5A0;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   FEATURES RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .features {
+        padding: 70px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 30px 25px;
+    }
+
+}
+/* =========================================
+   WHY CYBERSECURITY MATTERS
+========================================= */
+
+.why-cybersecurity {
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    background: #080D1A;
+}
+
+
+/* Image Section */
+
+.why-image {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.why-image img {
+    width: 100%;
+    max-width: 450px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 30px rgba(0, 212, 255, 0.15));
+    transition: 0.4s ease;
+}
+
+.why-image img:hover {
+    transform: scale(1.04);
+}
+
+
+/* Content Section */
+
+.why-content {
+    width: 55%;
+}
+
+.why-content h2 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.why-content h2 span {
+    color: #00D4FF;
+}
+
+.why-content > p {
+    color: #A0AEC0;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+
+/* Security Benefits */
+
+.security-benefits {
+    margin: 30px 0;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+
+/* Benefit Icon */
+
+.benefit-icon {
+    min-width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 229, 160, 0.1);
+    border: 1px solid rgba(0, 229, 160, 0.3);
+    border-radius: 50%;
+    color: #00E5A0;
+    font-weight: 700;
+}
+
+
+/* Benefit Text */
+
+.benefit-item h3 {
+    color: #FFFFFF;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.benefit-item p {
+    color: #A0AEC0;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .why-cybersecurity {
+        gap: 35px;
+        padding: 80px 6%;
+    }
+
+    .why-content h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .why-cybersecurity {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .why-image {
+        width: 100%;
+    }
+
+    .why-image img {
+        max-width: 350px;
+    }
+
+    .why-content {
+        width: 100%;
+    }
+
+    .benefit-item {
+        text-align: left;
+    }
+
+}
+/* =========================================
+   COMMON CYBER THREATS SECTION
+========================================= */
+
+.threats-section {
+    padding: 100px 8%;
+    background: #101A2D;
+}
+
+
+/* Threats Container */
+
+.threats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* Threat Card */
+
+.threat-card {
+    background: #080D1A;
+    padding: 30px 25px;
+    border: 1px solid rgba(0, 212, 255, 0.12);
+    border-radius: 12px;
+    transition: 0.4s ease;
+    position: relative;
+}
+
+
+/* Card Hover */
+
+.threat-card:hover {
+    transform: translateY(-10px);
+    border-color: #00D4FF;
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.12);
+}
+
+
+/* Threat Icon */
+
+.threat-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 212, 255, 0.1);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    border-radius: 12px;
+    font-size: 30px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+
+.threat-card:hover .threat-icon {
+    transform: scale(1.1);
+    background: rgba(0, 212, 255, 0.2);
+}
+
+
+/* Threat Risk Labels */
+
+.threat-level {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+
+.high {
+    color: #FF9F43;
+    background: rgba(255, 159, 67, 0.1);
+}
+
+
+.critical {
+    color: #FF5C5C;
+    background: rgba(255, 92, 92, 0.1);
+}
+
+
+.medium {
+    color: #FFD166;
+    background: rgba(255, 209, 102, 0.1);
+}
+
+
+/* Threat Heading */
+
+.threat-card h3 {
+    color: #FFFFFF;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+
+/* Threat Description */
+
+.threat-card p {
+    color: #A0AEC0;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* Threat Link */
+
+.threat-link {
+    color: #00D4FF;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+
+.threat-link:hover {
+    color: #00E5A0;
+    letter-spacing: 0.5px;
+}
+
+
+/* View All Button */
+
+.threats-button {
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+/* =========================================
+   THREATS RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .threats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .threats-section {
+        padding: 70px 6%;
+    }
+
+    .threats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .threat-card {
+        padding: 30px 25px;
+    }
+
+}
