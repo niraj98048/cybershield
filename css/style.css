@@ -986,3 +986,255 @@ body {
     }
 
 }
+/* WHY CYBERSECURITY SECTION */
+
+.why-cyber {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 100px 8%;
+}
+
+.cyber-image {
+    flex: 1;
+}
+
+.cyber-image img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.cyber-content {
+    flex: 1;
+}
+
+.section-tag {
+    color: #00e5ff;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.cyber-content h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.cyber-content h2 span {
+    color: #00e5ff;
+}
+
+.cyber-content > p {
+    color: #b8c5d1;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.cyber-points {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.cyber-point {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cyber-point span {
+    color: #00e5ff;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.cyber-point p {
+    color: #ffffff;
+}
+
+.cyber-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 25px;
+    background: #00e5ff;
+    color: #081b29;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cyber-btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+/* COMMON CYBER THREATS SECTION */
+
+.threats-section {
+    padding: 100px 8%;
+    background: #0b2435;
+}
+
+.threats-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.threats-heading h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.threats-heading h2 span {
+    color: #00e5ff;
+}
+
+.threats-heading p {
+    color: #b8c5d1;
+    line-height: 1.7;
+}
+
+.threats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.threat-card {
+    background: #102f43;
+    padding: 30px 22px;
+    border: 1px solid rgba(0, 229, 255, 0.15);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.threat-card:hover {
+    transform: translateY(-10px);
+    border-color: #00e5ff;
+    box-shadow: 0 10px 30px rgba(0, 229, 255, 0.12);
+}
+
+.threat-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.threat-card h3 {
+    color: #ffffff;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.threat-card p {
+    color: #b8c5d1;
+    line-height: 1.7;
+    font-size: 14px;
+    min-height: 95px;
+}
+
+.threat-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #00e5ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.threat-card a:hover {
+    color: #ffffff;
+}
+@media (max-width: 1000px) {
+    .threats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .threats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .threats-heading h2 {
+        font-size: 30px;
+    }
+}
+/* CYBERSECURITY TIPS SECTION */
+
+.tips-section {
+    padding: 100px 8%;
+}
+
+.tips-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.tips-heading h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.tips-heading h2 span {
+    color: #00e5ff;
+}
+
+.tips-heading p {
+    color: #b8c5d1;
+    line-height: 1.7;
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.tip-card {
+    background: #102f43;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 229, 255, 0.15);
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+    box-shadow: 0 10px 30px rgba(0, 229, 255, 0.1);
+}
+
+.tip-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.tip-card h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.tip-card p {
+    color: #b8c5d1;
+    font-size: 14px;
+    line-height: 1.8;
+}
+@media (max-width: 900px) {
+    .tips-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-heading h2 {
+        font-size: 30px;
+    }
+}
